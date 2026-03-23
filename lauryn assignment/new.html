@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+  /* HAMBURGER + NAV */
+  header {
+    background: #1d3557;
+    color: white;
+    padding: 15px;
+    position: relative;
+  }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav a {
+    color: white;
+  }
+
+  .menu-toggle {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  /* DROPDOWN */
+  .dropdown {
+    position: relative;
+  }
+
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background: white;
+  }
+
+  .dropdown-content a {
+    display: block;
+    color: black;
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+
+  /* MOBILE */
+  @media (max-width: 600px) {
+    nav {
+      display: none;
+      flex-direction: column;
+    }
+
+    nav.active {
+      display: flex;
+    }
+
+    .menu-toggle {
+      display: block;
+    }
+  }
+
+  /* DARK MODE */
+  body.dark {
+    background-color: #222;
+    color: white;
+  }
+  </style>
+</head>
+
+<body class="home">
+
+<header>
+  <h1 id="mainHeading">Grab and Eat</h1>
+
+  <!-- Hamburger -->
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+
+    <div class="dropdown">
+      <a href="#">Menu ▼</a>
+      <div class="dropdown-content">
+        <a href="#">Breakfast</a>
+        <a href="#">Lunch</a>
+        <a href="#">Dinner</a>
+      </div>
+    </div>
+
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<h2>Our Story</h2>
+<p>We are a restaurant with good standards. We always make you proud.</p>
+
+<h2>Our Mission</h2>
+<p>To provide the best meals to our customers.</p>
+<p>We are proud of our meals.</p>
+
+<p style="color:blue;">
+  Come and enjoy your lunch at our restaurant and stand a chance to win a free breakfast!
+</p>
+
+<img src="restaurant.jpg" alt="restaurant logo">
+
+<h1>Welcome to Lauryn's Restaurant</h1>
+
+<!-- BUTTONS -->
+<button onclick="changeHeading()">Change Heading</button>
+<button onclick="toggleDarkMode()">Dark/Light Mode</button>
+
+<script>
+/* CONSOLE */
+console.log("Website loaded");
+console.log("Lauryn's Restaurant Home Page");
+
+/* CHANGE HEADING */
+function changeHeading() {
+  document.getElementById("mainHeading").innerText = "Enjoy Your Meal!";
+  console.log("Heading changed");
+}
+
+/* DARK MODE */
+function toggleDarkMode() {
+  document.body.classList.toggle("dark");
+  console.log("Dark mode toggled");
+}
+
+/* HAMBURGER MENU */
+function toggleMenu() {
+  document.getElementById("navMenu").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

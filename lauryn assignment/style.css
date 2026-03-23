@@ -1,0 +1,104 @@
+
+/* -------- General Page Styling -------- */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f3f3f3;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* -------- Headers -------- */
+h1 {
+  color: #e63946;
+  background-color: #f1faee;
+  padding: 20px;
+  border-bottom: 4px solid #a8dadc;
+}
+
+h2 {
+  color: #1d3557;
+  margin-top: 20px;
+}
+
+/* -------- Paragraphs -------- */
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 15px auto;
+  width: 80%;
+}
+
+/* -------- Images -------- */
+img {
+  width: 400px;
+  height: auto;
+  margin: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* -------- Links -------- */
+a {
+  color: white;
+  background-color: #457b9d;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+a:hover {
+  background-color: #1d3557;
+}
+
+/* -------- Tables -------- */
+table {
+  width: 70%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+th {
+  background-color: #1d3557;
+  color: white;
+}
+
+td {
+  background-color: #f1faee;
+}
+
+/* -------- Page Specific Backgrounds -------- */
+body.home {
+  background-color: #d4edda;
+}
+
+body.menu {
+  background-color: #e3f2fd;
+}
+
+body.contact {
+  background-color: #f3e5f5;
+}
+.dark-mode {
+  background-color: #222;
+  color: blue;
+  transition: 0.3s;
+}
+
+button {
+  margin: 10px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
